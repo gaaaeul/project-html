@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Menu Makanan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0d0a;
+      --accent: #d4a853;
+      --accent2: #e8c47a;
+      --text: #f0ead8;
+      --muted: #7a7060;
+      --border: #2e2820;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      font-family: 'Jost', sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .restaurant-header {
+      text-align: center;
+      padding: 48px 0 40px;
+    }
+    .tagline {
+      font-size: 0.65rem;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .restaurant-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .divider-line {
+      width: 80px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent));
+    }
+    .divider-line.right {
+      background: linear-gradient(90deg, var(--accent), transparent);
+    }
+    .divider-diamond {
+      width: 8px; height: 8px;
+      background: var(--accent);
+      transform: rotate(45deg);
+    }
+    .category { margin-bottom: 48px; }
+    .category-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .category-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 20px;
+      transition: all 0.2s;
+    }
+    .menu-item:hover { padding-left: 8px; }
+    .menu-item:hover .item-name { color: var(--accent2); }
+    .item-info { flex: 1; }
+    .item-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      transition: color 0.2s;
+    }
+    .item-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .badges { display: flex; gap: 6px; margin-top: 8px; }
+    .badge {
+      font-size: 0.6rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 2px;
+    }
+    .badge.pedas   { background: #3d1010; color: #e06060; }
+    .badge.populer { background: #1e2a10; color: #8ac760; }
+    .badge.baru    { background: #1a1a35; color: #7090e8; }
+    .badge.spesial { background: #2a1a00; color: var(--accent); }
+    .item-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .footer {
+      text-align: center;
+      padding: 40px 0 20px;
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="restaurant-header">
+      <p class="tagline">Restoran · Tangerang</p>
+      <h1 class="restaurant-name">Warung Nusantara</h1>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+      <p style="font-size:0.8rem;color:var(--muted);">Cita Rasa Asli Indonesia</p>
+    </div>
+
+    <div class="category">
+      <h2 class="category-title">✦ Makanan Utama</h2>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Nasi Goreng Spesial</div>
+          <div class="item-desc">Nasi goreng dengan telur, ayam, udang, kerupuk & acar</div>
+          <div class="badges">
+            <span class="badge populer">Populer</span>
+            <span class="badge pedas">Pedas</span>
+          </div>
+        </div>
+        <div class="item-price">Rp 35.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Ayam Bakar Bumbu Rujak</div>
+          <div class="item-desc">Ayam kampung bakar dengan bumbu rujak khas Jawa, lalapan & sambal</div>
+          <div class="badges"><span class="badge spesial">Spesial</span></div>
+        </div>
+        <div class="item-price">Rp 45.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Soto Betawi</div>
+          <div class="item-desc">Kuah santan gurih, daging sapi, kentang, tomat & emping</div>
+          <div class="badges"><span class="badge populer">Populer</span></div>
+        </div>
+        <div class="item-price">Rp 38.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Rendang Daging Sapi</div>
+          <div class="item-desc">Daging sapi empuk dimasak lama dengan rempah Padang pilihan</div>
+          <div class="badges">
+            <span class="badge spesial">Spesial</span>
+            <span class="badge pedas">Pedas</span>
+          </div>
+        </div>
+        <div class="item-price">Rp 55.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Gado-Gado Jakarta</div>
+          <div class="item-desc">Sayuran segar, lontong, tahu, tempe & saus kacang spesial</div>
+        </div>
+        <div class="item-price">Rp 28.000</div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2 class="category-title">✦ Mie & Bakso</h2>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Bakso Malang Komplit</div>
+          <div class="item-desc">Bakso sapi, tahu, mie kuning, bihun, siomay & kuah kaldu</div>
+          <div class="badges"><span class="badge populer">Populer</span></div>
+        </div>
+        <div class="item-price">Rp 32.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Mie Ayam Jamur</div>
+          <div class="item-desc">Mie kenyal dengan topping ayam jamur, bakso & pangsit goreng</div>
+        </div>
+        <div class="item-price">Rp 27.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Kwetiau Goreng Seafood</div>
+          <div class="item-desc">Kwetiau lebar, udang, cumi, sawi & tauge digoreng bumbu spesial</div>
+          <div class="badges"><span class="badge baru">Baru</span></div>
+        </div>
+        <div class="item-price">Rp 40.000</div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2 class="category-title">✦ Minuman</h2>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Es Teh Manis</div>
+          <div class="item-desc">Teh segar dengan es batu, manis alami</div>
+        </div>
+        <div class="item-price">Rp 8.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Jus Alpukat</div>
+          <div class="item-desc">Alpukat segar, susu kental manis & cokelat</div>
+          <div class="badges"><span class="badge populer">Populer</span></div>
+        </div>
+        <div class="item-price">Rp 18.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Es Jeruk Peras</div>
+          <div class="item-desc">Jeruk segar diperas langsung, tanpa pengawet</div>
+        </div>
+        <div class="item-price">Rp 12.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Es Campur Nusantara</div>
+          <div class="item-desc">Cincau, kolang-kaling, nata de coco, sirup & susu</div>
+          <div class="badges"><span class="badge spesial">Spesial</span></div>
+        </div>
+        <div class="item-price">Rp 20.000</div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2 class="category-title">✦ Dessert</h2>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Pisang Goreng Kremes</div>
+          <div class="item-desc">Pisang kepok goreng renyah dengan taburan kremes & madu</div>
+        </div>
+        <div class="item-price">Rp 15.000</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Klepon & Onde-Onde</div>
+          <div class="item-desc">Kue tradisional isi gula merah & wijen, disajikan hangat</div>
+          <div class="badges"><span class="badge baru">Baru</span></div>
+        </div>
+        <div class="item-price">Rp 12.000</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="divider" style="margin-bottom:16px;">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line right"></div>
+      </div>
+      Harga belum termasuk pajak · Tersedia menu vegetarian · Hubungi kami untuk pemesanan
+    </div>
+  </div>
+</body>
+</html>
